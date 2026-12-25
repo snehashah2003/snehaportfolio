@@ -17,6 +17,19 @@
     <title>Sneha Shahu | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+<style>
+@media(min-width:901px) and (max-width:1250px){
+.nav-links{gap:1vw}.nav-links a{font-size:clamp(11px,1.13vw,14px);white-space:nowrap}
+}
+#ai-videos{scroll-margin-top:80px}
+.reel-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;max-width:1250px;margin:auto}
+.reel-grid figure{background:white;border:1px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:0 10px 28px var(--shadow)}
+.reel-grid video{width:100%;display:block;aspect-ratio:9/16;background:#21181c;object-fit:contain}
+.reel-grid figcaption{padding:15px 16px 18px;font-size:17px;font-weight:600;line-height:1.35;color:var(--text)}
+.reel-grid small{display:block;color:var(--deep-pink);font-size:13px;margin-bottom:5px}
+@media(max-width:920px){.reel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:540px){.reel-grid{grid-template-columns:1fr;max-width:360px}}
+.project-links{margin-top:25px;display:flex;gap:15px;flex-wrap:wrap}</style>
 </head>
 
 
@@ -40,16 +53,18 @@
         <!-- MOBILE MENU BUTTON -->
         <button
             class="menu-toggle"
-            id="menu-toggle"
+            id="menuToggle"
+            type="button"
             aria-label="Open navigation menu"
             aria-expanded="false"
+            aria-controls="navLinks"
         >
             ☰
         </button>
 
 
         <!-- NAVIGATION -->
-        <ul class="nav-links" id="nav-links">
+        <ul class="nav-links" id="navLinks">
 
             <li>
                 <a href="#home">Home</a>
@@ -79,10 +94,10 @@
                 <a href="#projects">Projects</a>
             </li>
 
+            <li><a href="#ai-videos">AI Videos</a></li>
+            <!-- MOBILE CONTACT -->
             <li class="mobile-contact">
-                <a href="#contact">
-                    Contact Me
-                </a>
+                <a href="#contact">Contact Me</a>
             </li>
 
         </ul>
@@ -100,15 +115,17 @@
 
 
 <!-- =====================================================
-     HOME
+     MAIN CONTENT
 ===================================================== -->
 
 <main>
 
+
+<!-- =====================================================
+     HOME
+===================================================== -->
+
 <section class="hero" id="home">
-
-
-    <!-- HERO TEXT -->
 
     <div class="hero-content">
 
@@ -116,42 +133,34 @@
             WELCOME TO MY PORTFOLIO
         </p>
 
-
         <h1>
             Hi, I'm
             <span>Sneha Shahu</span>
         </h1>
 
-
         <h2>
-            QA Support • WordPress Developer • Designer
-        </h2>
-
+Front-End & WordPress Developer | Website Design | Software Quality Assurance       </h2>
 
         <p class="hero-description">
-
-            Computer System Engineering graduate with experience
-            in Software Quality Assurance, WordPress Development,
-            responsive web design, graphic design, and social
-            media management.
-
+            I am passionate about technology, software quality,
+            web development and creative design. I enjoy building
+            user-friendly digital experiences and testing systems
+            to make sure they work smoothly and reliably.
         </p>
 
 
         <div class="hero-buttons">
 
-            <a href="#contact" class="btn btn-primary">
-                Contact Me
-            </a>
-
-
             <a
-                href="Sneha Shahu Resume.pdf"
-                class="btn btn-outline"
-                download
+                href="#projects"
+                class="btn btn-primary"
             >
-                Download Resume
+                View My Projects
             </a>
+
+            <a href="./Sneha_Shahu_Resume_.pdf" class="btn btn-outline" download>
+    Download Resume
+</a>
 
         </div>
 
@@ -179,22 +188,18 @@
     </div>
 
 
-
-    <!-- HERO IMAGE -->
-
     <div class="hero-image">
 
         <div class="profile-frame">
 
             <img
-                src="sneha shah.jpg"
+                src="sneha.JPEG"
                 alt="Sneha Shahu"
             >
 
         </div>
 
     </div>
-
 
 </section>
 
@@ -206,18 +211,6 @@
 
 <section class="section about" id="about">
 
-
-    <div class="section-heading">
-
-        <p>GET TO KNOW ME</p>
-
-        <h2>
-            About <span>Me</span>
-        </h2>
-
-    </div>
-
-
     <div class="about-container">
 
 
@@ -226,8 +219,8 @@
             <div class="about-image-frame">
 
                 <img
-                    src="sneha.JPEG"
-                    alt="Sneha Shahu"
+                    src="sneha shah.jpg"
+                    alt="Sneha jpg"
                 >
 
             </div>
@@ -235,99 +228,75 @@
         </div>
 
 
-
         <div class="about-content">
 
-            <p class="mini-title">
-                WHO I AM
+            <p class="eyebrow">
+                ABOUT ME
             </p>
-
 
             <h3>
-                QA Support, Developer
-                <span>& Designer</span>
+                Technology Meets
+                <span>Creativity</span>
             </h3>
 
+            
+<p>
+    I'm Sneha Shahu, a Computer System Engineering (IT)
+    graduate passionate about technology, creativity,
+    and continuous learning.
+</p>
 
-            <p>
+<p>
+    Currently, I work in QA Support at Paaila Technology,
+    focusing on healthcare EMR/ERP software testing,
+    bug identification, and system functionality.
+</p>
 
-                I am Sneha Shahu, a Computer System Engineering
-                graduate with experience in Software Quality
-                Assurance, WordPress Development, responsive
-                website design, graphic design, and social
-                media management.
+<p>
+    Beyond my professional role, I explore Front-End
+    Web Development using HTML, CSS, and JavaScript,
+    Vibe Coding, AI-Assisted Development, WordPress,
+    Canva Graphic Design, AI Product Video Creation, and Social Media Management.
+</p>
 
-            </p>
+<p>
+    I enjoy building responsive websites, creating
+    digital designs, solving problems, and learning
+    new technologies.
+</p>
 
-
-            <p>
-
-                I enjoy combining technology, testing, development,
-                and design to create useful digital experiences.
-
-            </p>
 
 
             <div class="personal-info">
 
-
                 <div class="info-box">
-
                     <small>Name</small>
-
-                    <strong>
-                        Sneha Shahu
-                    </strong>
-
+                    <strong>Sneha Shahu</strong>
                 </div>
 
-
                 <div class="info-box">
-
                     <small>Location</small>
-
-                    <strong>
-                        Biratnagar, Nepal
-                    </strong>
-
+                    <strong>Biratnagar, Nepal</strong>
                 </div>
 
-
                 <div class="info-box">
-
                     <small>Email</small>
-
-                    <strong>
-                        snehashah1660@gmail.com
-                    </strong>
-
+                    <strong>snehashah1660@gmail.com</strong>
                 </div>
-
 
                 <div class="info-box">
-
                     <small>Phone</small>
-
-                    <strong>
-                        +977 971-2083970
-                    </strong>
-
+                    <strong>+977 971-2083970</strong>
                 </div>
-
 
             </div>
 
 
-            <a
-                href="Sneha Shahu Resume.pdf"
-                class="btn btn-primary"
-                download
-            >
-                Download Resume
-            </a>
+            <a href="./Sneha_Shahu_Resume_.pdf" class="btn btn-primary" download>
+    Download Resume
+</a>
 
         </div>
-
 
     </div>
 
@@ -339,15 +308,18 @@
      EDUCATION
 ===================================================== -->
 
-<section class="section section-light" id="education">
-
+<section
+    class="section section-light"
+    id="education"
+>
 
     <div class="section-heading">
 
-        <p>ACADEMIC BACKGROUND</p>
+        <p>MY EDUCATION</p>
 
         <h2>
-            My <span>Education</span>
+            Academic
+            <span>Background</span>
         </h2>
 
     </div>
@@ -355,9 +327,8 @@
 
     <div class="education-card">
 
-
         <div class="education-date">
-            DEC 2025
+            Completed Dec 2025
         </div>
 
 
@@ -367,20 +338,18 @@
                 BSc (Hons) Computer System Engineering (IT)
             </h3>
 
-
             <h4>
                 ISMT College, Biratnagar
             </h4>
 
-
-            <p class="highlight-text">
-                Offered by University of Sunderland, UK
+            <p>
+                Offered by University of Sunderland,
+                United Kingdom
             </p>
 
-
-            <p>
-                <strong>Award Classification:</strong>
-                Second Class Honors (First Division)
+            <p class="highlight-text">
+                Award Classification:
+                Second Class Honors (1st Division)
             </p>
 
 
@@ -388,33 +357,36 @@
                 Academic Exposure & Projects
             </h5>
 
-
             <ul>
 
                 <li>
-                    Designed basic network models using
+                    Created basic network models using
                     Cisco Packet Tracer.
                 </li>
 
                 <li>
                     Developed small-scale applications
-                    during programming coursework.
+                    and systems during programming coursework.
                 </li>
 
                 <li>
-                    Worked with Java, Python, databases,
+                    Worked with Java, Python, databases
                     and system documentation.
                 </li>
 
                 <li>
-                    Gained introductory exposure to mobile
-                    application development and web technologies.
+                    Gained introductory exposure to
+                    mobile application development.
+                </li>
+
+                <li>
+                    Studied web technologies and
+                    software development concepts.
                 </li>
 
             </ul>
 
         </div>
-
 
     </div>
 
@@ -427,7 +399,6 @@
 ===================================================== -->
 
 <section class="section" id="skills">
-
 
     <div class="section-heading">
 
@@ -443,123 +414,99 @@
     <div class="skills-grid">
 
 
-        <article class="skill-card">
+        <div class="skill-card">
 
-            <div class="card-number">
-                01
-            </div>
+            <div class="card-number">01</div>
 
-            <h3>
-                Software Quality Assurance
-            </h3>
+            <h3>Software QA Support</h3>
 
             <p>
                 Manual testing, functional testing,
-                regression testing, bug reporting,
-                and retesting.
+                usability testing, regression testing,
+                bug reporting and retesting.
             </p>
 
-        </article>
+        </div>
 
 
+        <div class="skill-card">
 
-        <article class="skill-card">
+            <div class="card-number">02</div>
 
-            <div class="card-number">
-                02
-            </div>
-
-            <h3>
-                Healthcare EMR / ERP
-            </h3>
+            <h3>Healthcare EMR/ERP Testing</h3>
 
             <p>
-                Testing healthcare workflows,
-                system modules, frontend functionality,
-                and backend processes.
+                Experience testing registration,
+                appointments, billing, pharmacy,
+                optical and surgery modules.
             </p>
 
-        </article>
+        </div>
 
 
+        <div class="skill-card">
 
-        <article class="skill-card">
+            <div class="card-number">03</div>
 
-            <div class="card-number">
-                03
-            </div>
-
-            <h3>
-                WordPress Development
-            </h3>
+            <h3>WordPress Development</h3>
 
             <p>
                 WordPress themes, plugins,
-                customization, website creation,
-                and content management.
+                content management and website maintenance.
             </p>
 
-        </article>
+        </div>
 
 
+        <div class="skill-card">
 
-        <article class="skill-card">
+            <div class="card-number">04</div>
 
-            <div class="card-number">
-                04
-            </div>
-
-            <h3>
-                Responsive Web Design
-            </h3>
+            <h3>Responsive Web Design</h3>
 
             <p>
-                Creating clean and responsive
-                websites for desktop, tablet,
-                and mobile devices.
+                Creating websites that work properly
+                on mobile, tablet, laptop and desktop.
             </p>
 
-        </article>
+        </div>
 
 
+        <div class="skill-card">
 
-        <article class="skill-card">
+            <div class="card-number">05</div>
 
-            <div class="card-number">
-                05
-            </div>
-
-            <h3>
-                Graphic Design
-            </h3>
+            <h3>Canva & Graphic Design</h3>
 
             <p>
-                Canva designs, promotional posters,
-                banners, and social media creatives.
+                Creating promotional graphics,
+                posters and visual content for
+                businesses and social media.
             </p>
 
-        </article>
+        </div>
 
 
+        <div class="skill-card">
 
-        <article class="skill-card">
+            <div class="card-number">06</div>
 
-            <div class="card-number">
-                06
-            </div>
-
-            <h3>
-                Social Media Handling
-            </h3>
+            <h3>Social Media Handling</h3>
 
             <p>
                 Social media page management,
-                content creation, publishing,
-                and consistent posting.
+                content creation and consistent posting.
             </p>
 
-        </article>
+        </div>
 
+
+        <div class="skill-card">
+            <div class="card-number">07</div>
+            <h3>AI Product Video Creation</h3>
+            <p>I write scripts, generate product visuals with AI, and edit short ads and reels with captions and voiceovers.</p>
+            <a href="#ai-videos" style="color:var(--deep-pink);text-decoration:underline">Watch my reels ↓</a>
+        </div>
 
     </div>
 
@@ -576,10 +523,9 @@
     id="experience"
 >
 
-
     <div class="section-heading">
 
-        <p>MY PROFESSIONAL JOURNEY</p>
+        <p>MY JOURNEY</p>
 
         <h2>
             Work <span>Experience</span>
@@ -591,177 +537,160 @@
     <div class="timeline">
 
 
-        <!-- EXPERIENCE 1 -->
+        <!-- QA SUPPORT -->
 
-        <article class="timeline-item">
+        <div class="timeline-item">
 
             <div class="timeline-dot"></div>
-
 
             <div class="timeline-card">
 
                 <span class="date-badge">
-                    AUG 2026 – PRESENT
+                    Aug 2026 – Present
                 </span>
-
 
                 <h3>
                     QA Support
                 </h3>
 
-
                 <h4>
                     Paaila Technology
                 </h4>
 
-
-                <p class="highlight-text">
-                    Dynamic EMR Healthcare ERP
+                <p>
+                    Working with Dynamic EMR Healthcare ERP
+                    and supporting software quality assurance.
                 </p>
-
 
                 <ul>
 
                     <li>
                         Perform manual testing of
-                        Healthcare EMR/ERP modules.
+                        healthcare EMR/ERP modules.
                     </li>
 
                     <li>
-                        Test Patient Registration,
-                        Doctor Registration, Appointment
-                        and Scheduling workflows.
+                        Test Patient Registration
+                        and Doctor Registration.
                     </li>
 
                     <li>
-                        Test Billing, Pharmacy,
-                        Optical, and Surgery modules.
+                        Test Appointment and Scheduling.
                     </li>
 
                     <li>
-                        Identify functional and
-                        usability issues.
+                        Test Billing, Pharmacy and Optical.
                     </li>
 
                     <li>
-                        Report bugs and retest
-                        resolved issues.
+                        Test Surgery-related workflows.
                     </li>
 
                     <li>
-                        Perform regression testing
-                        following system changes.
+                        Identify functional and usability issues.
+                    </li>
+
+                    <li>
+                        Report bugs and perform
+                        retesting and regression testing.
                     </li>
 
                 </ul>
 
             </div>
 
-        </article>
+        </div>
 
 
+        <!-- WORDPRESS -->
 
-        <!-- EXPERIENCE 2 -->
-
-        <article class="timeline-item">
+        <div class="timeline-item">
 
             <div class="timeline-dot"></div>
-
 
             <div class="timeline-card">
 
                 <span class="date-badge">
-                    NOV 2025 – MAY 2026
+                    Nov 2025 – May 2026
                 </span>
-
 
                 <h3>
                     WordPress Developer
                 </h3>
 
-
                 <h4>
                     InDesign Media
                 </h4>
 
-
                 <ul>
 
                     <li>
-                        Designed and managed responsive
-                        WordPress websites.
+                        Developed responsive WordPress websites.
                     </li>
 
                     <li>
-                        Worked on website customization
-                        and content management.
+                        Managed website content and publishing.
                     </li>
 
                     <li>
-                        Created posters and social
-                        media creatives using Canva.
+                        Created visual content using Canva.
                     </li>
 
                     <li>
-                        Updated website content and
-                        assisted with optimization.
-                    </li>
-
-                    <li>
-                        Assisted with technical SEO.
+                        Worked on website optimization
+                        and technical SEO.
                     </li>
 
                 </ul>
 
             </div>
 
-        </article>
+        </div>
 
 
+        <!-- SOCIAL MEDIA -->
 
-        <!-- EXPERIENCE 3 -->
-
-        <article class="timeline-item">
+        <div class="timeline-item">
 
             <div class="timeline-dot"></div>
 
-
             <div class="timeline-card">
+
+                <span class="date-badge">
+                    Experience
+                </span>
 
                 <h3>
                     Social Media Handler
                 </h3>
 
-
                 <h4>
                     Shree Ganpati Plastic Bora Udyog
                 </h4>
 
-
                 <ul>
 
                     <li>
-                        Managed social media pages
-                        and promotional content.
+                        Managed social media pages.
                     </li>
 
                     <li>
-                        Maintained consistent
-                        social media posting.
+                        Created and published promotional content.
                     </li>
 
                     <li>
-                        Created more than 150
-                        promotional posters and
-                        social media creatives
-                        using Canva.
+                        Designed promotional graphics using Canva.
+                    </li>
+
+                    <li>
+                        Created more than 150 promotional posters.
                     </li>
 
                 </ul>
 
             </div>
 
-        </article>
+        </div>
 
 
     </div>
@@ -779,10 +708,9 @@
     id="certifications"
 >
 
-
     <div class="section-heading">
 
-        <p>LEARNING & DEVELOPMENT</p>
+        <p>ACHIEVEMENTS</p>
 
         <h2>
             Certifications &
@@ -795,10 +723,50 @@
     <div class="cert-grid">
 
 
-        <article class="cert-card">
+        <div class="cert-card">
 
             <div class="cert-number">
                 01
+            </div>
+
+            <h3>
+                WordPress for Beginners:
+                Build Professional Websites
+            </h3>
+
+            <p>Udemy</p>
+
+            <small>
+                March 2026
+            </small>
+
+        </div>
+
+
+        <div class="cert-card">
+
+            <div class="cert-number">
+                02
+            </div>
+
+            <h3>
+                Generative AI for Business Leaders:
+                Drive AI-Powered Growth
+            </h3>
+
+            <p>Udemy</p>
+
+            <small>
+                January 2026
+            </small>
+
+        </div>
+
+
+        <div class="cert-card">
+
+            <div class="cert-number">
+                03
             </div>
 
             <h3>
@@ -813,53 +781,7 @@
                 Hotel Harrison Palace
             </small>
 
-        </article>
-
-
-
-        <article class="cert-card">
-
-            <div class="cert-number">
-                02
-            </div>
-
-            <h3>
-                WordPress for Beginners:
-                Build Professional Websites
-            </h3>
-
-            <p>
-                Udemy
-            </p>
-
-            <small>
-                March 2026
-            </small>
-
-        </article>
-
-
-
-        <article class="cert-card">
-
-            <div class="cert-number">
-                03
-            </div>
-
-            <h3>
-                Generative AI for Business Leaders:
-                Drive AI-Powered Growth
-            </h3>
-
-            <p>
-                Udemy
-            </p>
-
-            <small>
-                January 2026
-            </small>
-
-        </article>
+        </div>
 
 
     </div>
@@ -877,7 +799,6 @@
     id="projects"
 >
 
-
     <div class="section-heading">
 
         <p>MY WORK</p>
@@ -890,9 +811,71 @@
 
 
     <div class="projects-grid">
+        
+<!-- SHREE GANPATI PLASTIC UDHYOG WEBSITE -->
+<div class="project-card">
+    <div class="project-number">06</div>
+    <h3>Birat Creative House – WordPress Website</h3>
+    <p>I built this responsive website in WordPress using Elementor. Visitors can explore design and video services, browse work samples, and request a quote. I exported the site as static pages and published it on GitHub Pages.</p>
+    <div class="tags">
+        <span>WordPress</span>
+        <span>Elementor</span>
+        <span>Responsive Design</span>
+        <span>GitHub Pages</span>
+    </div>
+    <div class="project-links">
+        <a href="https://snehashah2003.github.io/Birat-creative-House/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Live Website ↗</a>
+    </div>
+</div>
+
+<div class="project-card">
+
+    <div class="project-number">05</div>
+
+    <h3>Shree Ganpati Plastic Udhyog – Business Website</h3>
+
+    <p>
+        Designed and developed a responsive business website
+        using HTML, CSS, and JavaScript. Created Home, About,
+        and Contact pages to showcase company information,
+        PP woven packaging products, and contact details.
+        Implemented mobile-friendly navigation and deployed
+        the website using GitHub Pages with a custom domain
+        and Cloudflare DNS configuration.
+    </p>
+
+    <div class="tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Responsive Design</span>
+        <span>GitHub Pages</span>
+        <span>Cloudflare</span>
+    </div>
+
+    <div class="project-links">
+        <a href="https://shreeganpatiplasticudhyog.com.np/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary">
+            View Live Website ↗
+        </a>
+
+        <a href="https://github.com/snehashah2003/SPGU"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-outline">
+            GitHub Code ↗
+        </a>
+    </div>
+
+</div>
 
 
-        <article class="project-card">
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-card">
 
             <div class="project-number">
                 01
@@ -904,23 +887,25 @@
 
             <p>
                 Designed and developed a responsive
-                business website using WordPress
-                with a clean and user-friendly layout.
+                business website using WordPress,
+                focusing on usability, layout and
+                content presentation.
             </p>
 
             <div class="tags">
 
                 <span>WordPress</span>
+                <span>Responsive Design</span>
                 <span>Web Design</span>
-                <span>Responsive</span>
 
             </div>
 
-        </article>
+        </div>
 
 
+        <!-- PROJECT 2 -->
 
-        <article class="project-card">
+        <div class="project-card">
 
             <div class="project-number">
                 02
@@ -931,24 +916,26 @@
             </h3>
 
             <p>
-                Performed software quality assurance
-                testing across healthcare system
-                workflows and modules.
+                Performed testing on healthcare
+                EMR/ERP workflows including patient
+                registration, appointments, billing,
+                pharmacy and surgery modules.
             </p>
 
             <div class="tags">
 
                 <span>QA</span>
                 <span>Manual Testing</span>
-                <span>ERP</span>
+                <span>EMR/ERP</span>
 
             </div>
 
-        </article>
+        </div>
 
 
+        <!-- PROJECT 3 -->
 
-        <article class="project-card">
+        <div class="project-card">
 
             <div class="project-number">
                 03
@@ -959,49 +946,50 @@
             </h3>
 
             <p>
-                Created promotional posters,
-                digital content, and social media
-                creatives using Canva.
+                Created promotional graphics and
+                more than 150 social media posters
+                for business marketing.
             </p>
 
             <div class="tags">
 
                 <span>Canva</span>
-                <span>Design</span>
+                <span>Graphic Design</span>
                 <span>Social Media</span>
 
             </div>
 
-        </article>
+        </div>
 
 
+        <!-- PROJECT 4 -->
 
-        <article class="project-card">
+        <div class="project-card">
 
             <div class="project-number">
                 04
             </div>
 
             <h3>
-                Personal Portfolio
+                Personal Portfolio Website
             </h3>
 
             <p>
-                Created this responsive personal
-                portfolio website to showcase
-                education, skills, experience,
-                certifications, and projects.
+                Designed and developed this responsive
+                personal portfolio website to showcase
+                my education, skills, experience,
+                projects and certifications.
             </p>
 
             <div class="tags">
 
                 <span>HTML</span>
                 <span>CSS</span>
-                <span>Responsive</span>
+                <span>Responsive Design</span>
 
             </div>
 
-        </article>
+        </div>
 
 
     </div>
@@ -1010,8 +998,53 @@
 
 
 
+<section class="section" id="ai-videos">
+  <div class="section-heading"><p>PRODUCT ADS &amp; REELS</p><h2>AI <span>Videos</span></h2></div>
+  <div class="reel-grid">
+    <figure>
+      <video controls playsinline preload="metadata" poster="video%20ai%20product/reel7.jpg" aria-label="Shree Ganpati Plastic Udhyog – PP Woven Bags" src="video%20ai%20product/reel7.mp4"><a href="video%20ai%20product/reel7.mp4">Watch PP Woven Bags</a></video>
+      <figcaption><small>Shree Ganpati Plastic Udhyog</small>PP Woven Bags</figcaption>
+    </figure>
+     <figure>
+      <video controls playsinline preload="metadata" poster="video%20ai%20product/reel6.jpg" aria-label="Shree Ganpati Plastic Udhyog – Sheru Bhai · Cut 2" src="video%20ai%20product/reel6.mp4"><a href="video%20ai%20product/reel6.mp4">Watch Sheru Bhai · Cut 2</a></video>
+      <figcaption><small>Shree Ganpati Plastic Udhyog</small>Sheru Bhai · Cut 2</figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="video%20ai%20product/reel0.jpg" aria-label="Shree Ganpati Plastic Udhyog – Inside the Factory" src="video%20ai%20product/reel0.mp4"><a href="video%20ai%20product/reel0.mp4">Watch Inside the Factory</a></video>
+      <figcaption><small>Shree Ganpati Plastic Udhyog</small>Inside the Factory</figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="video%20ai%20product/reel2.jpg" aria-label="Indra Foods – Masu Chiura" src="video%20ai%20product/reel2.mp4"><a href="video%20ai%20product/reel2.mp4">Watch Masu Chiura</a></video>
+      <figcaption><small>Indra Foods</small>Masu Chiura</figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="video%20ai%20product/reel1.jpg" aria-label="Himalayan Basket – Coming Soon to Nepal" src="video%20ai%20product/reel1.mp4"><a href="video%20ai%20product/reel1.mp4">Watch Coming Soon to Nepal</a></video>
+      <figcaption><small>Himalayan Basket</small>Coming Soon to Nepal</figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="video%20ai%20product/reel3.jpg" aria-label="Himalayan Basket – Beetroot Powder" src="video%20ai%20product/reel3.mp4"><a href="video%20ai%20product/reel3.mp4">Watch Beetroot Powder</a></video>
+      <figcaption><small>Himalayan Basket</small>Beetroot Powder</figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="video%20ai%20product/reel5.jpg" aria-label="Shree Ganpati Plastic Udhyog – Sheru Bhai · Cut 1" src="video%20ai%20product/reel5.mp4"><a href="video%20ai%20product/reel5.mp4">Watch Sheru Bhai · Cut 1</a></video>
+      <figcaption><small>Shree Ganpati Plastic Udhyog</small>Sheru Bhai · Cut 1</figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="video%20ai%20product/reel4.jpg" aria-label="Himalayan Basket – Beetroot Powder Demo" src="video%20ai%20product/reel4.mp4"><a href="video%20ai%20product/reel4.mp4">Watch Beetroot Powder Demo</a></video>
+      <figcaption><small>Himalayan Basket</small>Beetroot Powder Demo</figcaption>
+    </figure>
+    
+  </div>
+</section>
+<script>
+const portfolioReels = document.querySelectorAll('#ai-videos video');
+portfolioReels.forEach(clip => clip.addEventListener('play', () => {
+  portfolioReels.forEach(other => { if (other !== clip) other.pause(); });
+}));
+</script>
 <!-- =====================================================
      CONTACT
+     IMPORTANT: ONLY ONE CONTACT SECTION
 ===================================================== -->
 
 <section
@@ -1019,11 +1052,10 @@
     id="contact"
 >
 
-
     <div class="contact-container">
 
 
-        <!-- LEFT -->
+        <!-- LEFT SIDE -->
 
         <div class="contact-info">
 
@@ -1031,22 +1063,19 @@
                 GET IN TOUCH
             </p>
 
-
             <h2>
                 Let's Talk About Your
                 <span>Next Project</span>
             </h2>
 
-
             <p class="contact-description">
-
                 I'm open to professional opportunities,
                 collaborations, projects, and connecting
                 with people in technology and design.
-
             </p>
 
 
+            <!-- PHONE -->
 
             <div class="contact-item">
 
@@ -1067,6 +1096,7 @@
             </div>
 
 
+            <!-- ALTERNATE PHONE -->
 
             <div class="contact-item">
 
@@ -1076,17 +1106,21 @@
 
                 <div>
 
-                    <small>Alternate Phone</small>
+                    <small>
+                        Alternate Phone
+                    </small>
 
-                    <a href="tel:9815351113">
+                    <a href="tel:+9779815351113">
                         9815351113
                     </a>
+                    
 
                 </div>
 
             </div>
 
 
+            <!-- EMAIL -->
 
             <div class="contact-item">
 
@@ -1098,7 +1132,9 @@
 
                     <small>Email</small>
 
-                    <a href="mailto:snehashah1660@gmail.com">
+                    <a
+                        href="mailto:snehashah1660@gmail.com"
+                    >
                         snehashah1660@gmail.com
                     </a>
 
@@ -1107,6 +1143,7 @@
             </div>
 
 
+            <!-- LINKEDIN -->
 
             <div class="contact-item">
 
@@ -1131,6 +1168,7 @@
             </div>
 
 
+            <!-- GITHUB -->
 
             <div class="contact-item">
 
@@ -1155,6 +1193,7 @@
             </div>
 
 
+            <!-- LOCATION -->
 
             <div class="contact-item">
 
@@ -1174,13 +1213,25 @@
 
             </div>
 
+
         </div>
 
 
 
-        <!-- RIGHT FORM -->
+        <!-- =================================================
+             RIGHT SIDE CONTACT FORM
+        ================================================== -->
 
         <div class="contact-form">
+
+            <h3>
+                Send Me a Message
+            </h3>
+
+            <p class="form-description">
+                Have a project, opportunity or question?
+                Feel free to send me a message.
+            </p>
 
 
             <form
@@ -1188,6 +1239,8 @@
                 method="POST"
             >
 
+
+                <!-- NAME + EMAIL -->
 
                 <div class="form-row">
 
@@ -1207,7 +1260,6 @@
                         >
 
                     </div>
-
 
 
                     <div class="form-group">
@@ -1230,6 +1282,7 @@
                 </div>
 
 
+                <!-- PHONE + SUBJECT -->
 
                 <div class="form-row">
 
@@ -1248,7 +1301,6 @@
                         >
 
                     </div>
-
 
 
                     <div class="form-group">
@@ -1271,6 +1323,7 @@
                 </div>
 
 
+                <!-- MESSAGE -->
 
                 <div class="form-group">
 
@@ -1281,13 +1334,12 @@
                     <textarea
                         id="message"
                         name="message"
-                        rows="7"
+                        rows="6"
                         placeholder="Write your message..."
                         required
                     ></textarea>
 
                 </div>
-
 
 
                 <button
@@ -1300,7 +1352,6 @@
 
             </form>
 
-
         </div>
 
 
@@ -1309,12 +1360,14 @@
 </section>
 
 
+<!-- END MAIN -->
 </main>
 
 
 
 <!-- =====================================================
      FOOTER
+     IMPORTANT: ONLY ONE FOOTER
 ===================================================== -->
 
 <footer class="footer">
@@ -1323,25 +1376,24 @@
     <div class="footer-container">
 
 
-        <!-- FOOTER BRAND -->
+        <!-- BRAND -->
 
         <div class="footer-brand">
 
-            <a href="#home" class="footer-logo">
+            <a
+                href="#home"
+                class="footer-logo"
+            >
                 Sneha<span>.shahu</span>
             </a>
 
-
-            <p>
-                QA Support • WordPress Developer • Designer
+            <p class="footer-role">
+               Front-End Web Developer | HTML, CSS & JavaScript | GitHub & Cloudflare | QA Support
             </p>
 
-
             <p class="footer-description">
-
-                Creating, testing, and designing
+                Creating, testing and designing
                 meaningful digital experiences.
-
             </p>
 
         </div>
@@ -1356,19 +1408,27 @@
                 Quick Links
             </h3>
 
-            <a href="#home">Home</a>
+            <a href="#home">
+                Home
+            </a>
 
-            <a href="#about">About</a>
+            <a href="#about">
+                About Me
+            </a>
 
-            <a href="#skills">Skills</a>
+            <a href="#education">
+                Education
+            </a>
 
-            <a href="#experience">Experience</a>
+            <a href="#skills">
+                Skills
+            </a>
 
         </div>
 
 
 
-        <!-- MORE -->
+        <!-- EXPLORE -->
 
         <div class="footer-column">
 
@@ -1376,7 +1436,9 @@
                 Explore
             </h3>
 
-            <a href="#education">Education</a>
+            <a href="#experience">
+                Experience
+            </a>
 
             <a href="#certifications">
                 Certifications
@@ -1385,16 +1447,17 @@
             <a href="#projects">
                 Projects
             </a>
+            <a href="#ai-videos">AI Videos</a>
 
             <a href="#contact">
-                Contact
+                Contact Me
             </a>
 
         </div>
 
 
 
-        <!-- SOCIAL -->
+        <!-- CONNECT -->
 
         <div class="footer-column">
 
@@ -1403,11 +1466,9 @@
             </h3>
 
             <a
-                href="https://github.com/snehashah2003"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:snehashah1660@gmail.com"
             >
-                GitHub
+                Email
             </a>
 
             <a
@@ -1418,8 +1479,12 @@
                 LinkedIn
             </a>
 
-            <a href="mailto:snehashah1660@gmail.com">
-                Email Me
+            <a
+                href="https://github.com/snehashah2003"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                GitHub
             </a>
 
         </div>
@@ -1429,10 +1494,13 @@
 
 
 
+    <!-- FOOTER BOTTOM -->
+
     <div class="footer-bottom">
 
         <p>
-            © 2026 Sneha Shahu. All Rights Reserved.
+            © 2026 Sneha Shahu.
+            All Rights Reserved.
         </p>
 
         <a href="#home">
@@ -1447,58 +1515,117 @@
 
 
 <!-- =====================================================
-     MOBILE MENU SCRIPT
+     MOBILE MENU JAVASCRIPT
 ===================================================== -->
 
 <script>
 
     const menuToggle =
-        document.getElementById("menu-toggle");
+        document.getElementById("menuToggle");
 
     const navLinks =
-        document.getElementById("nav-links");
+        document.getElementById("navLinks");
 
 
-    menuToggle.addEventListener("click", function () {
+    /* OPEN / CLOSE MENU */
 
-        navLinks.classList.toggle("active");
+    menuToggle.addEventListener(
+        "click",
+        function () {
 
-        const menuIsOpen =
-            navLinks.classList.contains("active");
+            navLinks.classList.toggle("active");
 
-        menuToggle.innerHTML =
-            menuIsOpen ? "✕" : "☰";
+            const isOpen =
+                navLinks.classList.contains("active");
 
-        menuToggle.setAttribute(
-            "aria-expanded",
-            menuIsOpen
+            menuToggle.innerHTML =
+                isOpen ? "✕" : "☰";
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                isOpen
+            );
+
+        }
+    );
+
+
+    /* CLOSE MENU WHEN A LINK IS CLICKED */
+
+    const links =
+        navLinks.querySelectorAll("a");
+
+    links.forEach(function (link) {
+
+        link.addEventListener(
+            "click",
+            function () {
+
+                navLinks.classList.remove("active");
+
+                menuToggle.innerHTML = "☰";
+
+                menuToggle.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+            }
         );
 
     });
 
 
+    /* CLOSE MENU WHEN CHANGING TO DESKTOP */
 
-    document
-        .querySelectorAll(".nav-links a")
-        .forEach(function (link) {
+    window.addEventListener(
+        "resize",
+        function () {
 
-            link.addEventListener(
-                "click",
-                function () {
+            if (window.innerWidth > 900) {
 
-                    navLinks.classList.remove("active");
+                navLinks.classList.remove("active");
 
-                    menuToggle.innerHTML = "☰";
+                menuToggle.innerHTML = "☰";
 
-                    menuToggle.setAttribute(
-                        "aria-expanded",
-                        "false"
-                    );
+                menuToggle.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
 
-                }
-            );
+            }
 
-        });
+        }
+    );
+
+
+    /* CLOSE MOBILE MENU WHEN CLICKING OUTSIDE */
+
+    document.addEventListener(
+        "click",
+        function (event) {
+
+            const clickedInsideNavbar =
+                event.target.closest(".navbar");
+
+            if (
+                !clickedInsideNavbar &&
+                navLinks.classList.contains("active")
+            ) {
+
+                navLinks.classList.remove("active");
+
+                menuToggle.innerHTML = "☰";
+
+                menuToggle.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+            }
+
+        }
+    );
 
 </script>
 
